@@ -257,12 +257,12 @@ class DataPlotter:
                                  cmap='viridis',
                                  # norm=LogNorm(vmin=flux_range_correct[flux_range_correct > 0].min() / 1e6 / 1e6,
                                  #              vmax=flux_range_correct.max() / 1e6 / 1e6)
-                                 norm=LogNorm(vmin,
-                                              vmax),
+                                 # norm=LogNorm(vmin,
+                                 #              vmax),
                                  # norm=LogNorm(vmin=1e4,
                                  #              vmax=flux_range_correct.max() / 1e6)
-                                 # vmin=vmin,
-                                 # vmax=vmax
+                                 vmin=vmin,
+                                 vmax=vmax
                                  )
             cax = inset_axes(
                 ax,
